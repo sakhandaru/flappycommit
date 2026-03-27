@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flappy Commit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hud-frame">
+      <canvas id="gameCanvas" aria-label="Flappy Commit game canvas"></canvas>
+      <div class="hud-overlay">
+        <div class="hud-top">
+          <span id="scoreLabel">Commits Pushed: 0</span>
+          <span id="highScoreLabel">High Score: 0</span>
+        </div>
+        <div id="statusBadge" class="status-badge hidden">GRAVITY SHIFT!</div>
+        <div id="pauseBadge" class="pause-badge hidden">PAUSED</div>
+      </div>
+    </section>
+
+    <section class="notes">
+      <p><strong>Controls</strong>: Space / Click / Tap = flap, <strong>P</strong> = pause</p>
+      <p>Theme: toxic code review, monochrome chaos, and random anti-gravity.</p>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
